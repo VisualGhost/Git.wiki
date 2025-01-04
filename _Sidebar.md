@@ -11,6 +11,7 @@
 
 *** 
 
+* [Merge](https://github.com/VisualGhost/Git/wiki/Merge)
 * [Unstage a deleted file in git](https://github.com/VisualGhost/Git/wiki/Unstage-a-deleted-file-in-git)
 * [Remove a folder from git tracking](https://github.com/VisualGhost/Git/wiki/Remove-a-folder-from-git-tracking)
 * [Commiting only one file or directory](https://github.com/VisualGhost/Git/wiki/Commiting-only-one-file-or-directory)
