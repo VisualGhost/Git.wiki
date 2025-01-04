@@ -1,0 +1,1 @@
+`git merge name` where `name` is the name of the branch that will be merged into the receiving branch.
